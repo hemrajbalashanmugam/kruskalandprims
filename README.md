@@ -1,0 +1,2 @@
+# kruskalandprims
+Kruskal and prims
